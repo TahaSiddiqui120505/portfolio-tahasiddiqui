@@ -127,3 +127,59 @@ body {
     @apply w-6 h-6 text-muted hover:text-light transition-colors duration-300;
   }
 }
+
+/* =============================================
+   MOBILE RESPONSIVENESS FIXES
+   Only affects screens < 768px (mobile)
+   Desktop layout is completely unchanged
+   ============================================= */
+
+/* Prevent any horizontal scroll globally */
+html, body {
+  overflow-x: hidden;
+}
+
+@media (max-width: 767px) {
+  /* --- Hero Section --- */
+  /* Remove the negative left margin that pushes content off-screen */
+  .hero-content {
+    margin-left: 0 !important;
+    max-width: 100% !important;
+  }
+
+  /* Hero top bar: allow text to wrap instead of overflow */
+  .hero-topbar {
+    flex-wrap: wrap;
+    gap: 4px;
+    font-size: 10px;
+  }
+
+  /* --- Chatbot --- */
+  /* Keep chatbot fully on-screen on narrow phones */
+  .chatbot-window {
+    right: 8px !important;
+    left: 8px !important;
+    width: auto !important;
+    max-height: 80vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .chatbot-messages {
+    flex: 1;
+    overflow-y: auto;
+  }
+
+  /* --- Skills --- */
+  /* "Ready to collaborate" CTA: stack on mobile */
+  .skills-cta {
+    text-align: center;
+  }
+
+  /* --- Footer nav --- */
+  .footer-nav {
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+  }
+}

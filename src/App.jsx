@@ -10,6 +10,7 @@ import Education from './components/Education.jsx';
 import Contact from './components/Contact.jsx';
 import Footer from './components/Footer.jsx';
 import Loader from './components/Loader.jsx';
+import Chatbot from './components/Chatbot.jsx';
 
 function App() {
   const [loading, setLoading] = useState(true);
@@ -48,6 +49,7 @@ function App() {
                     <Contact />
                   </main>
                   <Footer />
+                  <Chatbot />
                 </motion.div>
               )}
             </AnimatePresence>

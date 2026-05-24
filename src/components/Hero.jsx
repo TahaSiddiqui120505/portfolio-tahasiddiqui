@@ -63,7 +63,7 @@ const Hero = () => {
   };
 
   return (
-    <section id="home" className="h-screen flex items-center relative overflow-hidden">
+    <section id="home" className="min-h-screen h-screen flex items-center relative overflow-hidden">
       {/* Background elements */}
       <div className="absolute inset-0 -z-10 overflow-hidden">
         <motion.div
@@ -95,7 +95,7 @@ const Hero = () => {
       </div>
 
       {/* Nothing-styled top bar */}
-      <div className="absolute top-0 left-0 right-0 bg-primary bg-opacity-50 flex justify-between items-center px-6 py-1 border-b border-muted border-opacity-10">
+      <div className="hero-topbar absolute top-0 left-0 right-0 bg-primary bg-opacity-50 flex justify-between items-center px-6 py-1 border-b border-muted border-opacity-10">
         <div className="font-mono text-xs text-muted">{formatTime(currentTime)}-{formatDate(currentTime)}</div>
         <div className="font-mono text-xs text-muted">~TAHA SIDDIQUI</div>
       </div>
@@ -108,7 +108,7 @@ const Hero = () => {
         </div>
 
         <motion.div
-          className="max-w-3xl -ml-[20vh]"
+          className="hero-content max-w-3xl -ml-[20vh]"
           variants={containerVariants}
           initial="hidden"
           animate="visible"

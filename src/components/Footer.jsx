@@ -28,7 +28,7 @@ const Footer = () => {
             whileInView={{ opacity: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="flex space-x-6"
+            className="footer-nav flex space-x-6"
           >
             <a href="#home" className="text-muted hover:text-light transition-colors">Home</a>
             <a href="#projects" className="text-muted hover:text-light transition-colors">Projects</a>
